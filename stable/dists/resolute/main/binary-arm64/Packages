@@ -17,19 +17,19 @@ Description: OpenPGP key for the ameriDroid / indieDroid APT repository
  signed-by= in APT sources.
 
 Package: indiedroid-nova
-Version: 0.2ubuntu1
+Version: 0.5ubuntu1
 Architecture: all
 Maintainer: Panda <panda@ameridroid.com>
-Installed-Size: 19
-Depends: ameridroid-archive-keyring, python3, zstd
+Installed-Size: 21
+Depends: ameridroid-archive-keyring, python3, zstd, device-tree-compiler
 Multi-Arch: foreign
 Priority: optional
 Section: metapackages
-Filename: pool/main/i/indiedroid-nova/indiedroid-nova_0.2ubuntu1_all.deb
-Size: 3280
-SHA256: 360643090e35d0612f8b0dff02e73123a0a0345302973305d77bdf0018ca7219
-SHA1: bad7ebd64a845df3d06decca033ebd2942d0a2e7
-MD5sum: e2438d5d0e6ce8dcc7317db710fb0561
+Filename: pool/main/i/indiedroid-nova/indiedroid-nova_0.5ubuntu1_all.deb
+Size: 4564
+SHA256: 8aa1206664bac4c3f0ab2c63387054f68467cc716448b80ce11fd238059e43b2
+SHA1: b1e5fa0232fb03d2cca4376bc03b8b18dac03a83
+MD5sum: 1826b845dd8b3967f27e7c6922697cfe
 Description: Indiedroid Nova board support (bugfix channel)
  Installed on every Indiedroid Nova image. It is empty for now; later
  versions can ship fixes (files, maintainer scripts, or new dependencies)

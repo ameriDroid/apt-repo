@@ -1,0 +1,3 @@
+# Over GitHub's 100 MB limit: these live only on apt.ameridroid.com (copied into /srv/apt/repo there).
+# The signed indexes still list them; GitHub Pages just 404s them, and apt falls back per file.
+testing/pool/main/l/linux-upstream/linux-image-*-nova-hs400_*.deb
