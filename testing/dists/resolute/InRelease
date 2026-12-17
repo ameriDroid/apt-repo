@@ -4,33 +4,33 @@ Hash: SHA512
 Origin: indieDroid
 Label: indieDroid APT Repository
 Codename: resolute
-Date: Thu, 17 Dec 2026 15:09:40 UTC
+Date: Thu, 17 Dec 2026 22:54:12 UTC
 Architectures: arm64
 Components: main
 Description: Custom APT repository for software packages supporting Debian-based distributions for indieDroid Products (Ubuntu Resolute testing).
 MD5Sum:
- 79f19622c79ea733e2d108e9ece86266 1445 main/binary-arm64/Packages
- f8c8275d687ccdb6784526ad32d96852 633 main/binary-arm64/Packages.gz
+ 48ee17accc8a8c965a16595593febd25 1445 main/binary-arm64/Packages
+ 66300e5920009dead5ac0461d04c8773 633 main/binary-arm64/Packages.gz
  2eaa2a13c9a681b8a3a8c3e799883bc0 234 main/binary-arm64/Release
  d41d8cd98f00b204e9800998ecf8427e 0 main/debian-installer/binary-arm64/Packages
  7029066c27ac6f5ef18d660d5741979a 20 main/debian-installer/binary-arm64/Packages.gz
 SHA1:
- b14859b213f49ccae8098f0114817edc798a0395 1445 main/binary-arm64/Packages
- ac439ff9b7a81a42bc32240aa60ada9622c8f315 633 main/binary-arm64/Packages.gz
+ 2af501d22bc92c666b9bbba7828a92a7c7eea52a 1445 main/binary-arm64/Packages
+ 905c8caeaf8658514b588f733b6eed0abdd86154 633 main/binary-arm64/Packages.gz
  088d2b24612ddaa66167419a81cdfa39dcd0ee51 234 main/binary-arm64/Release
  da39a3ee5e6b4b0d3255bfef95601890afd80709 0 main/debian-installer/binary-arm64/Packages
  46c6643f07aa7f6bfe7118de926b86defc5087c4 20 main/debian-installer/binary-arm64/Packages.gz
 SHA256:
- 413a3b485cc488bf06fad8040160dc987904597d7b8857d03cfcf023688057a6 1445 main/binary-arm64/Packages
- 9c9c4d0fda49e7a4f16ef157ce843916511fac9e461f601558d42cf3971887be 633 main/binary-arm64/Packages.gz
+ 44e78795f474ddb006f53086b88c9bab88fd2fedfb715bdd4ad3b18c0a4b6c23 1445 main/binary-arm64/Packages
+ 57f890e9d8990bdf04696bf7efb2c69efb76935334b75bf701bc708d1be0795d 633 main/binary-arm64/Packages.gz
  33e63b201a1d64eb9815a0bca982d5d07a00d0d24750ae276ecbdcb1809f46ba 234 main/binary-arm64/Release
  e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 0 main/debian-installer/binary-arm64/Packages
  59869db34853933b239f1e2219cf7d431da006aa919635478511fabbfc8849d2 20 main/debian-installer/binary-arm64/Packages.gz
 -----BEGIN PGP SIGNATURE-----
 
-iJEEARYKADkWIQSIq/5UFjMmhQCNv6ICLb85v1iLuQUCayP8ohsUgAAAAAAEAA5t
-YW51MiwyLjUrMS4xMiwwLDMACgkQAi2/Ob9Yi7kP9QEAj296R2b+3y3D0pGai/3n
-4wsZVXPWgNZM634jlZtTWXsA/jLEfc5k4BScEmyUqyA9jJuxpwdN8jlYg2k/9Xre
-B7sF
-=GT/W
+iJEEARYKADkWIQSIq/5UFjMmhQCNv6ICLb85v1iLuQUCayRoFRsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwwLDMACgkQAi2/Ob9Yi7llagEA3JlhaEAt2QrDCsyA2ctl
+67UmP2aZbNyURLB+cqOGdx0BAOcLmoY9o3vAOFypnhXFIa1WkGFOGeYvdaE16pLl
+HLYG
+=7fN3
 -----END PGP SIGNATURE-----

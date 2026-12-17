@@ -1,17 +1,17 @@
 Package: linux-headers-7.4.0-rc7-nova-hs400
 Source: linux-upstream
-Version: 7.4.0~rc7-gdb76e4b3b62c-2
+Version: 7.4.0~rc7-gdb76e4b3b62c-3
 Architecture: arm64
-Maintainer: root <root@545c79e12744>
-Installed-Size: 61050
+Maintainer: root <root@10c1a954fd88>
+Installed-Size: 60593
 Homepage: https://www.kernel.org/
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux-upstream/linux-headers-7.4.0-rc7-nova-hs400_7.4.0~rc7-gdb76e4b3b62c-2_arm64.deb
-Size: 9959440
-SHA256: d307259cefd0705130e883bda6996ee08118fad156a764a29a2bc0f6fa0f9ca5
-SHA1: 67e6c6dea6a5f101b1795316542321df110f9ee2
-MD5sum: 81f800566c5cdc6d1a86af3ccf6d0c6e
+Filename: pool/main/l/linux-upstream/linux-headers-7.4.0-rc7-nova-hs400_7.4.0~rc7-gdb76e4b3b62c-3_arm64.deb
+Size: 9882552
+SHA256: d6cb4217acf6d100038bcf68cec19ebfa7a28018b4f174ce2910e6949832b2d2
+SHA1: 4d183f5812d38849a4f064985f3a30ce9b8c52f1
+MD5sum: 963817ce911b8b5af50dc2ec90776fd6
 Description: Linux kernel headers for 7.4.0-rc7-nova-hs400 on arm64
  This package provides kernel header files for 7.4.0-rc7-nova-hs400 on arm64
  .
@@ -19,18 +19,18 @@ Description: Linux kernel headers for 7.4.0-rc7-nova-hs400 on arm64
 
 Package: linux-image-7.4.0-rc7-nova-hs400
 Source: linux-upstream
-Version: 7.4.0~rc7-gdb76e4b3b62c-2
+Version: 7.4.0~rc7-gdb76e4b3b62c-3
 Architecture: arm64
-Maintainer: root <root@545c79e12744>
-Installed-Size: 729067
+Maintainer: root <root@10c1a954fd88>
+Installed-Size: 177192
 Homepage: https://www.kernel.org/
 Priority: optional
 Section: kernel
-Filename: pool/main/l/linux-upstream/linux-image-7.4.0-rc7-nova-hs400_7.4.0~rc7-gdb76e4b3b62c-2_arm64.deb
-Size: 110197724
-SHA256: fa37a81c13f412d92ec8234d3938d274de50ad47b48579ba76bf40998878f2f2
-SHA1: 58e5a799ea7cdf43bbcf0b460fab6b04a4c696a6
-MD5sum: f1d3bb7163578c7dd018259d220ebf84
+Filename: pool/main/l/linux-upstream/linux-image-7.4.0-rc7-nova-hs400_7.4.0~rc7-gdb76e4b3b62c-3_arm64.deb
+Size: 144469444
+SHA256: 0389aad97eea177c449884d8d68deb32ebbcd6f8af55bb04a3b75cdb366c07fe
+SHA1: dbbb6e2a85c2d7ae5ebfbd668df954af3f6ff838
+MD5sum: 0f7fd538f6fc3d215b32ca27484aac0b
 Description: Linux kernel, version 7.4.0-rc7-nova-hs400
  This package contains the Linux kernel, modules and corresponding other
  files, version: 7.4.0-rc7-nova-hs400.
